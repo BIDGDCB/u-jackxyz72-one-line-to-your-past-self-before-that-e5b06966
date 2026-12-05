@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """One Line to Your Past Self Before That Trade.
 
-Writes exactly one line to a past self about to put the house deposit into a 'guaranteed' 100x long at $69,420, eleven minutes before the liquidation screenshot to /output/entry.txt. The line is fixed in this
-file: the program's whole job is to deliver it exactly, inside the
-competition gate (1-280 characters, one line).
+Exactly one line, sent back to the moment before the house deposit
+went into a 'guaranteed' 100x long at $69,420. Eleven minutes later
+comes the liquidation screenshot and the landlord. Written verbatim
+to entry.txt. Gate: 1-280 characters, one line.
 """
 
 import os
 
+# A specific price and a specific landlord: that is what makes it sting.
 LINE = "Do NOT put the house deposit into that 'guaranteed' 100x long at $69,420 — in eleven minutes you'll be explaining a liquidation screenshot to your landlord."
 
 

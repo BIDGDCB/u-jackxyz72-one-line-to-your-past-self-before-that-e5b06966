@@ -8,7 +8,7 @@ Entry for the make.fun competition `u-jackxyz72-one-line-to-your-past-self-befor
 
 `main.py` writes exactly one line to a past self about to put the house deposit into a 'guaranteed' 100x long at $69,420, eleven minutes before the liquidation screenshot to `/output/entry.txt`.
 
-The line is 156 characters and 26 words, inside the competition gate (1-280 characters, one line).
+The line is 156 characters and 26 words, inside the competition gate (1-280 characters, one line). Naming the exact price and the landlord makes the warning feel like a memory, not advice.
 
 ## Run it
 
